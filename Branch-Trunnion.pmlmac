@@ -1,0 +1,81 @@
+﻿$S-  -- Synonym translation OFF
+-- ----------------------------------------------------------------
+-- Data Listing    Date : 27 Mar 2026 11:40
+
+ONERROR GOLABEL /ERROR3
+
+INPUT BEGIN
+NEW BRANCH
+BUIL false
+SHOP false
+HPOS W 14144.25mm S 1101.6mm U 57.15mm
+TPOS W 14144.25mm N 3305.8mm U 500.00mm
+HDIR N
+TDIR D
+LHEA true
+LTAI true
+HBOR 100mm
+TBOR 100mm
+HCON BWD
+TCON BWD
+LNTP unset
+TEMP 60degC
+PRES 2000000pascal
+TPRESS 0pascal
+HSTU SPCOMPONENT /A3B/PA100
+CCEN 0
+CCLA 0
+PSPE SPECIFICATION /A3B
+ISPE Nulref
+TSPE Nulref
+DUTY unset
+DSCO unset
+PTSP unset
+INSC unset
+PLANU unset
+DELDSG FALS
+LCHKDA '27/03/2026 11:34:58'
+
+NEW TEE
+POS W 14144.25mm N 1592.33mm U 57.15mm
+ORI Y is W and Z is U
+BUIL false
+SHOP true
+SPRE SPCOMPONENT /A3B/ST:100_100
+LSTU SPCOMPONENT /A3B/PA100
+ORIF true
+POSF true
+DELDSG FALS
+
+END
+NEW ELBOW
+POS W 14144.25mm N 3305.8mm U 57.15mm
+ORI Y is U and Z is E
+BUIL false
+SHOP true
+SPRE SPCOMPONENT /A3B/EA100
+LSTU SPCOMPONENT /A3B/PA100
+ORIF true
+POSF true
+ISPE SPECIFICATION /W
+TSPE SPECIFICATION /S-TRACING
+DELDSG FALS
+
+END
+END
+OLD BRANCH 8 of PIPE 1 of ZONE /ZONE-ALL-DISC-AREA04
+FLUR FLUID /SEA-WATER
+
+INPUT END  BRANCH 8 of PIPE 1 of ZONE /ZONE-ALL-DISC-AREA04
+INPUT FINISH
+-- Switch synonyms back on if an error occurs.
+LABEL /ERROR3
+handle ANY
+$S+
+RETURN ERROR
+endhandle
+
+-- End Data Listing    Date : 27 Mar 2026 11:40
+$S+  -- Synonym translation ON
+-- ----------------------------------------------------------------
+
